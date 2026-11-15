@@ -24,6 +24,8 @@ Day 45 of Udemy's "100 Days of Code: The Complete Python Pro Bootcamp": web scra
 
 The only runtime dependencies are `requests` and `beautifulsoup4`.
 
+Besides the program, the repository holds `framework/` (the SQA and QC framework, a git submodule that the project documents follow), `.editorconfig` (the editor settings of its baseline) and `.env.example` (placeholders for the git host tokens that the framework scripts read; the program reads no environment variable).
+
 ## 📋 Requirements
 
 - Python 3.13 or newer (the `venv` module comes with it).
@@ -223,7 +225,7 @@ The tests use saved pages and never touch the network. Lint and types: `ruff che
 
 ## 📄 License
 
-See [LICENSE](./LICENSE).
+The project is licensed under the GNU Affero General Public License v3.0 only (AGPL-3.0-only); see the [LICENSE](./LICENSE) file.
 
 ## 🔗 Links
 
@@ -235,25 +237,21 @@ See [LICENSE](./LICENSE).
 
 | Document | What it tells you |
 | --- | --- |
-| [AGENTS.md][agents] | The rules AI agents follow in this repository |
 | [Business Case][BC-001] | Why the project exists, its scope and success criteria |
 | [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
 | [Project Plan][PP-001] | The gateways and their schedule |
 | [Milestones][milestones] | One document per gateway: Go/No-Go criteria and tasks |
 | [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
-| [Framework README][framework-readme] | The framework this project uses |
-| [Framework changelog][framework-changelog] | What changed in each framework release |
+| [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
 
 ---
 
 [repository]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/045-scrape-movies
 [documentation]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/045-scrape-movies/wiki
 [issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/045-scrape-movies/issues
-[agents]: ./AGENTS.md
 [BC-001]: ./docs/business-case.md
 [SA-001]: ./docs/stakeholder-analysis.md
 [PP-001]: ./docs/project-plan.md
 [milestones]: ./docs/milestones/
 [registry]: ./docs/artifact-registry.md
-[framework-readme]: ./framework/README.md
-[framework-changelog]: ./framework/CHANGELOG.md
+[TM-001]: ./docs/sqa/traceability-matrix.md

@@ -1,4 +1,4 @@
-**English** · [Dansk](Home-da) · [Bahasa Melayu](Home-ms)
+**scrape-movies**
 
 - [Home](Home)
 - [Setup](Setup)
@@ -8,22 +8,8 @@
 - [Top 100 movies](Top-100-Movies)
 - [What we gained](Gains)
 
-**Dansk**
+**Languages**
 
-- [Hjem](Home-da)
-- [Opsætning](Setup-da)
-- [Parsing af HTML](Parsing-HTML-da)
-- [Hacker News](Hacker-News-da)
-- [Etik ved scraping](Scraping-Ethics-da)
-- [Top 100 film](Top-100-Movies-da)
-- [Hvad vi lærte](Gains-da)
-
-**Bahasa Melayu**
-
-- [Utama](Home-ms)
-- [Persediaan](Setup-ms)
-- [Menghurai HTML](Parsing-HTML-ms)
-- [Hacker News](Hacker-News-ms)
-- [Etika mengikis web](Scraping-Ethics-ms)
-- [100 filem terbaik](Top-100-Movies-ms)
-- [Apa yang kita pelajari](Gains-ms)
+- English: [Home](Home)
+- Dansk: [Hjem](Home-da)
+- Bahasa Melayu: [Utama](Home-ms)
