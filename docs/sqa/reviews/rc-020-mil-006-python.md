@@ -9,7 +9,7 @@
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial review record; verdict Go (autonomous, not independent) | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Initial review record; verdict Go (autonomous, not independent) | [51ab15b] |
 
 ---
 
@@ -59,3 +59,4 @@ Go: no Mandatory criterion fails and none is Pending. Stand-in review in autonom
 
 [MIL-006]: ../../milestones/mil-006-framework-baseline.md
 [QC-PY-001]: ../../../framework/qc/code/qc-programming-python.md
+[51ab15b]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/045-scrape-movies/commit/51ab15ba4ba925bc069994b0f9765e350182ac9c
