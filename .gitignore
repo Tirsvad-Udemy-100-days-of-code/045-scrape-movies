@@ -1,6 +1,7 @@
 # Secrets: personal tokens are never part of the project
 .env
 .env.*
+!.env.example
 
 # Python
 __pycache__/
