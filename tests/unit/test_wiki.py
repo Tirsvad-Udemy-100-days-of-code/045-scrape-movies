@@ -60,8 +60,12 @@ def test_wiki_when_translated_keeps_code_blocks_in_english() -> None:
             assert CODE_BLOCK.findall(_read(page, suffix)) == english, (page, suffix)
 
 
-def test_sidebar_when_read_lists_every_language_page() -> None:
+def test_sidebar_when_read_lists_every_english_page_and_each_language_home() -> None:
     sidebar = (WIKI / "_Sidebar.md").read_text(encoding="utf-8")
+    for page in _pages(""):
+        assert f"]({page})" in sidebar, page
     for suffix in LANGUAGES:
-        for page in _pages(""):
-            assert f"]({page}{suffix})" in sidebar, (page, suffix)
+        assert f"](Home{suffix})" in sidebar, suffix
+    for page in _pages("") - {"Home"}:
+        for suffix in ("-da", "-ms"):
+            assert f"]({page}{suffix})" not in sidebar, (page, suffix)
