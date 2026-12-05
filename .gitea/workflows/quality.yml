@@ -19,7 +19,8 @@ concurrency:
 
 jobs:
   quality:
-    name: Quality checks
+    # the job's name has no space: the runner uses it as a DNS alias of the job container
+    name: quality
     permissions:
       contents: read
     uses: TirSystem/git-workflows/.gitea/workflows/quality-checks.yml@v2
